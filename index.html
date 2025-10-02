@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sabor & Alma | Restaurante en Barcelona - Donde cada bocado cuenta</title>
+  <meta name="description" content="Sabor & Alma: restaurante elegante en Barcelona con cocina mediterránea de autor. Reservas online, menús degustación y pedidos para llevar." />
+  <meta name="keywords" content="restaurante, Barcelona, alta cocina, mediterráneo, reservas, takeaway, menú degustación" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sabor & Alma | Restaurante en Barcelona" />
+  <meta property="og:description" content="Cocina mediterránea de autor en un ambiente elegante y moderno. Donde cada bocado cuenta." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1920&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wyMDkyOXwwfDF8c2VhcmNofDN8fHJlc3RhdXJhbnR8ZW58MHx8fHwxNzAwMDAwMDAw&fm=webp" />
+  <meta property="og:url" content="https://sabor-alma.example.com" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23a37b46'/%3E%3Cpath d='M22 14v36M42 14v36M17 20h10M37 20h10M17 32h10M37 32h10M17 44h10M37 44h10' stroke='%23ffffff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/34600000000" class="whatsapp" target="_blank" rel="noopener" aria-label="Chatear por WhatsApp">
+    <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M19.11 17.37c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.62.14-.19.27-.71.88-.87 1.06-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.33-.8-.71-1.35-1.58-1.51-1.85-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.62-1.49-.85-2.04-.22-.53-.44-.46-.62-.46-.16 0-.34-.02-.52-.02s-.48.07-.73.34c-.25.27-.96.94-.96 2.29 0 1.35.99 2.65 1.13 2.82.14.18 1.95 2.98 4.72 4.17.66.28 1.18.45 1.58.58.66.21 1.26.18 1.73.11.53-.08 1.6-.65 1.83-1.28.23-.63.23-1.16.16-1.28-.07-.11-.25-.18-.52-.32zM16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.46 1.64 6.33L3 29l6.82-1.79A13 13 0 1 0 16 3zm0 2.5A10.5 10.5 0 1 1 5.5 16 10.5 10.5 0 0 1 16 5.5z"/></svg>
+  </a>
+
+  <!-- Back to top -->
+  <button class="back-to-top" aria-label="Volver arriba" title="Volver arriba">↑</button>
+
+  <!-- Header / Navbar -->
+  <header class="header" role="banner">
+    <nav class="navbar" role="navigation" aria-label="Principal">
+      <a href="#inicio" class="logo" aria-label="Ir al inicio">Sabor <span>&amp;</span> Alma</a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="nav-links" role="menubar">
+        <li role="none"><a role="menuitem" href="#inicio">Inicio</a></li>
+        <li role="none"><a role="menuitem" href="#historia">Historia</a></li>
+        <li role="none"><a role="menuitem" href="#menu">Menú</a></li>
+        <li role="none"><a role="menuitem" href="#galeria">Galería</a></li>
+        <li role="none"><a role="menuitem" href="#eventos">Eventos</a></li>
+        <li role="none"><a role="menuitem" href="#reservas">Reservas</a></li>
+        <li role="none"><a role="menuitem" href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero" aria-label="Portada" style="background-image:url('https://images.unsplash.com/photo-1526318472351-c75fcf070305?q=80&w=2000&auto=format&fit=crop&fm=webp');">
+    <div class="overlay"></div>
+    <div class="hero-content animate fade-up" role="img" aria-label="Mesa elegante con vajilla y copas">
+      <h1 class="brand">Sabor <span>&amp;</span> Alma</h1>
+      <p class="tagline">Donde cada bocado cuenta</p>
+      <div class="cta">
+        <a href="#reservas" class="btn primary" aria-label="Ir a reservas">Reservar ahora</a>
+        <a href="#menu" class="btn outline" aria-label="Ir al menú">Pedir online</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Historia -->
+    <section id="historia" class="section container animate fade-in" aria-labelledby="historia-title">
+      <h2 id="historia-title" class="section-title">Nuestra historia</h2>
+      <div class="grid two">
+        <p>
+          En el corazón de Barcelona, <strong>Sabor & Alma</strong> nació del deseo de celebrar la cocina mediterránea con un enfoque contemporáneo. Nuestros chefs interpretan recetas tradicionales con técnicas de vanguardia, priorizando el producto local, de temporada y de origen responsable.
+        </p>
+        <p>
+          Cada detalle de la experiencia ha sido pensado para despertar los sentidos: una carta dinámica, una bodega cuidada y un servicio cercano. Creemos que la gastronomía es un lenguaje universal capaz de emocionar; por eso, en cada plato buscamos equilibrio, honestidad y alma.
+        </p>
+      </div>
+    </section>
+
+    <!-- Menú -->
+    <section id="menu" class="section container animate fade-in" aria-labelledby="menu-title">
+      <h2 id="menu-title" class="section-title">Menú</h2>
+
+      <div class="menu-category">
+        <h3>Entrantes</h3>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Tartar de salmón con aguacate" />
+            <div>
+              <h4>Tartar de salmón y aguacate</h4>
+              <p>Dados de salmón fresco, aguacate maduro, lima y sésamo tostado.</p>
+              <span class="price">14,50 €</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1505575982941-7a5332f52a48?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Carpaccio de ternera con parmesano" />
+            <div>
+              <h4>Carpaccio de ternera</h4>
+              <p>Láminas finas con lascas de parmesano, rúcula y aceite de trufa.</p>
+              <span class="price">13,00 €</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Burrata cremosa con tomates cherry" />
+            <div>
+              <h4>Burrata cremosa</h4>
+              <p>Tomates cherry confitados, albahaca fresca y aceite ahumado.</p>
+              <span class="price">12,50 €</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="menu-category">
+        <h3>Platos principales</h3>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1514512364185-4c2b3b537b35?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Pulpo a la brasa con parmentier" />
+            <div>
+              <h4>Pulpo a la brasa</h4>
+              <p>Parmentier de patata, pimentón de la Vera y alioli suave.</p>
+              <span class="price">22,00 €</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Rissotto de setas cremoso" />
+            <div>
+              <h4>Risotto de setas</h4>
+              <p>Arborio, boletus y parmesano curado, mantequilla noisette.</p>
+              <span class="price">18,50 €</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1499028344343-cd173ffc68a9?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Burger gourmet con queso y bacon" />
+            <div>
+              <h4>Hamburguesa de vaca madurada</h4>
+              <p>Queso ahumado, panceta crujiente, cebolla caramelizada y pan brioche.</p>
+              <span class="price">16,90 €</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1543352634-8730f13c33a2?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Pasta fresca con salsa de tomate" />
+            <div>
+              <h4>Tagliatelle al pomodoro</h4>
+              <p>Pasta fresca, tomate San Marzano, albahaca y aceite de oliva virgen extra.</p>
+              <span class="price">15,00 €</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="menu-category">
+        <h3>Postres</h3>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1514512364185-4c2b3b537b35?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Tarta de queso cremosa" />
+            <div>
+              <h4>Tarta de queso horneada</h4>
+              <p>Textura cremosa, base de galleta de mantequilla y coulis de frutos rojos.</p>
+              <span class="price">7,50 €</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Mousse de chocolate" />
+            <div>
+              <h4>Mousse de chocolate 70%</h4>
+              <p>Textura aireada, sal de Ibiza y aceite de oliva virgen extra.</p>
+              <span class="price">6,90 €</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="menu-category">
+        <h3>Bebidas</h3>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1532634896-26909d0d4b6a?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Copa de vino tinto" />
+            <div>
+              <h4>Vino tinto D.O. Priorat (copa)</h4>
+              <p>Selección de bodega, aromas a fruta madura y especias.</p>
+              <span class="price">5,50 €</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1541976076758-347942db1970?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Café espresso" />
+            <div>
+              <h4>Espresso</h4>
+              <p>Mezcla arábica, tueste medio y crema persistente.</p>
+              <span class="price">2,20 €</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1541977336797-74b02b5f43ff?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Agua con gas" />
+            <div>
+              <h4>Agua con gas</h4>
+              <p>Botella 330 ml.</p>
+              <span class="price">2,00 €</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="section container animate fade-in" aria-labelledby="galeria-title">
+      <h2 id="galeria-title" class="section-title">Galería</h2>
+      <div class="gallery-grid">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Mesa del comedor con copas" />
+        <img loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Interior del restaurante" />
+        <img loading="lazy" src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Plato gourmet con vegetales" />
+        <img loading="lazy" src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Cocina abierta" />
+        <img loading="lazy" src="https://images.unsplash.com/photo-1421622548261-c45bfe178854?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Copa de vino y botella" />
+        <img loading="lazy" src="https://images.unsplash.com/photo-1544025162-93f0f5a2c8b3?q=80&w=800&auto=format&fit=crop&fm=webp" alt="Postre elegante" />
+      </div>
+    </section>
+
+    <!-- Eventos / Promociones -->
+    <section id="eventos" class="section container animate fade-in" aria-labelledby="eventos-title">
+      <h2 id="eventos-title" class="section-title">Eventos y promociones</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Menú degustación de temporada</h3>
+          <p>Seis pases que recorren ingredientes locales en su mejor momento. Disponible de jueves a sábado.</p>
+          <span class="badge">52 €</span>
+        </article>
+        <article class="card">
+          <h3>Maridaje con bodega invitada</h3>
+          <p>Cata guiada y cena maridaje con pequeños productores del Priorat.</p>
+          <span class="badge">Plazas limitadas</span>
+        </article>
+        <article class="card">
+          <h3>Brunch de domingo</h3>
+          <p>Formato relajado con música en vivo y opciones dulces y saladas.</p>
+          <span class="badge">De 11:00 a 15:00</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Reseñas -->
+    <section id="resenas" class="section container animate fade-in" aria-labelledby="resenas-title">
+      <h2 id="resenas-title" class="section-title">Reseñas</h2>
+      <div class="testimonials">
+        <figure class="testimonial">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop&fm=webp" alt="Retrato de Laura" />
+          <blockquote>Experiencia impecable. Platos equilibrados y un servicio que te hace sentir en casa.</blockquote>
+          <figcaption>Laura G.</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?q=80&w=400&auto=format&fit=crop&fm=webp" alt="Retrato de Javier" />
+          <blockquote>El menú degustación es un viaje por el Mediterráneo. Repetiré sin dudar.</blockquote>
+          <figcaption>Javier M.</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=400&auto=format&fit=crop&fm=webp" alt="Retrato de Marta" />
+          <blockquote>Ambiente cálido, música suave y una bodega espectacular. Perfecto para celebrar.</blockquote>
+          <figcaption>Marta R.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Reservas -->
+    <section id="reservas" class="section container animate fade-in" aria-labelledby="reservas-title">
+      <h2 id="reservas-title" class="section-title">Reservas</h2>
+      <form id="reserva-form" class="form" aria-label="Formulario de reservas" novalidate>
+        <div class="form-row">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="user_name" placeholder="Tu nombre" required aria-required="true" />
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="user_email" placeholder="tu@email.com" required aria-required="true" />
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="form-row">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="user_phone" placeholder="600 000 000" pattern="^[0-9\s+()-]{6,}$" required aria-required="true" />
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="form-grid">
+          <div class="form-row">
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" name="date" required aria-required="true" />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="form-row">
+            <label for="hora">Hora</label>
+            <input type="time" id="hora" name="time" required aria-required="true" />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="form-row">
+            <label for="personas">Nº de personas</label>
+            <input type="number" id="personas" name="people" min="1" max="20" value="2" required aria-required="true" />
+            <small class="error" aria-live="polite"></small>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="mensaje">Mensaje (opcional)</label>
+          <textarea id="mensaje" name="message" rows="3" placeholder="Alergias, preferencias…"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn primary" aria-label="Enviar reserva">Enviar reserva</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+      <p class="privacy">Usamos tus datos solo para gestionar tu reserva. Al enviar aceptas nuestra política de privacidad.</p>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section container animate fade-in" aria-labelledby="contacto-title">
+      <h2 id="contacto-title" class="section-title">Contacto</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p><strong>Dirección:</strong> Carrer de la Savina 22, 08011 Barcelona</p>
+          <p><strong>Horario:</strong> Mar-Dom 13:00–16:00 y 20:00–23:30</p>
+          <p><strong>Tel:</strong> <a href="tel:+34930000000">+34 930 000 000</a></p>
+          <p><strong>Email:</strong> <a href="mailto:hola@saboralma.com">hola@saboralma.com</a></p>
+          <div class="socials" aria-label="Redes sociales">
+            <a href="#" aria-label="Facebook" class="social">Facebook</a>
+            <a href="#" aria-label="Instagram" class="social">Instagram</a>
+            <a href="#" aria-label="TikTok" class="social">TikTok</a>
+          </div>
+        </div>
+        <div class="map">
+          <iframe title="Mapa de Sabor & Alma" loading="lazy" style="border:0" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2993.153996084608!2d2.163!3d41.385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a2f3c%3A0x0!2sBarcelona!5e0!3m2!1ses!2ses!4v1700000000000"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <p>© <span id="year"></span> Sabor & Alma. Todos los derechos reservados.</p>
+    <p class="madeby">Sitio web ficticio para demostración.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
